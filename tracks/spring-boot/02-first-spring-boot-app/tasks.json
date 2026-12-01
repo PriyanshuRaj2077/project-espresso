@@ -1,0 +1,32 @@
+[
+  {
+    "id": "task-1",
+    "title": "GET /ping health endpoint",
+    "description": "Annotate MenuController with @RestController and map GET /ping to return plain text 'pong'.",
+    "interview": false
+  },
+  {
+    "id": "task-2",
+    "title": "GET /menu JSON list",
+    "description": "Map GET /menu to return all 4 MenuItem records in exact menu order as JSON.",
+    "interview": false
+  },
+  {
+    "id": "task-3",
+    "title": "GET /hello/{station} path variable",
+    "description": "Map GET /hello/{station} to return plain text 'Welcome to Tapri Cloud, <station>'.",
+    "interview": false
+  },
+  {
+    "id": "task-4",
+    "title": "GET /menu/under?price=N filter",
+    "description": "Map GET /menu/under with @RequestParam price returning items with price < N (400 if missing/invalid).",
+    "interview": false
+  },
+  {
+    "id": "task-5",
+    "title": "Annotate TapriApplication and explain @SpringBootApplication",
+    "description": "Enable Spring Boot boot annotations on TapriApplication and explain all 3 meta-annotations in answer.txt.",
+    "interview": true
+  }
+]

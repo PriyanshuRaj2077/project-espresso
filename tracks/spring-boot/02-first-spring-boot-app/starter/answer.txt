@@ -1,0 +1,5 @@
+# Interview Defense (Task 5)
+# Explain the three annotations combined by @SpringBootApplication:
+# 1. @SpringBootConfiguration
+# 2. @EnableAutoConfiguration
+# 3. @ComponentScan
