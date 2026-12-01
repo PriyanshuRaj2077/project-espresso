@@ -1,0 +1,3 @@
+# Interview Defense (Task 5)
+# Explain why the mixed System.out.print and System.out.println snippet produces those exact lines.
+# Contrast what System.out.print and System.out.println do with the cursor and newlines.

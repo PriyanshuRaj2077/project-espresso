@@ -64,7 +64,7 @@ def main(argv: list[str] | None = None) -> int:
     env = os.environ.copy()
     env["PYTHONUTF8"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
-    env["JAVA_TOOL_OPTIONS"] = "-Dfile.encoding=UTF-8"
+    env["JAVA_TOOL_OPTIONS"] = "-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8"
 
     print(f"Starting {chapter_key} offline via '{mvn_bin} -o spring-boot:run'...")
     print(f"Workspace: {workspace_dir}")

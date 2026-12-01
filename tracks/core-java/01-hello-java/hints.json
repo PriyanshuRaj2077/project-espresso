@@ -1,0 +1,27 @@
+{
+  "task-1": {
+    "1": "Use System.out.println twice so each header phrase lands on its own line.",
+    "2": "Check exact capitalization, spaces, and number of '=' signs on line 1 (3 on each side).",
+    "3": "Structure: call println with the banner title string first, then println with the subtitle string."
+  },
+  "task-2": {
+    "1": "This method returns a String instead of printing directly to System.out.",
+    "2": "Make sure you include the comma after 'Tapri', the word 'Platform', and the trailing '!'.",
+    "3": "Structure: build and return a formatted string interpolating the stationCode parameter."
+  },
+  "task-3": {
+    "1": "Use String concatenation or String.format to join the item name, hyphen separator, rupee symbol, and integer price.",
+    "2": "Verify exact spacing around the hyphen (' - ') and make sure there is no space between '₹' and the number.",
+    "3": "Structure: return a string combining item, ' - ₹', and price."
+  },
+  "task-4": {
+    "1": "Reuse the three helper methods you already built instead of duplicating banner or menu formatting.",
+    "2": "Print the banner first, then the greeting returned for stationCode, then each of the 3 menu items in order.",
+    "3": "Structure: call printBanner(), println(stationGreeting(stationCode)), then three println(formatMenuLine(...)) calls."
+  },
+  "task-5": {
+    "1": "Trace each System.out call one by one: ask whether the cursor stays on the current line or moves to a new line after each call.",
+    "2": "Combine consecutive print() fragments until a println() ends that line; check both your String[] elements in Counter.java and your written explanation in answer.txt.",
+    "3": "Structure: return a 3-element String array for the 3 resulting lines, and in answer.txt contrast how print keeps the cursor on the same line while println appends a newline."
+  }
+}

@@ -386,7 +386,7 @@ def cmd_check(args: argparse.Namespace) -> int:
     env = os.environ.copy()
     env["PYTHONUTF8"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
-    env["JAVA_TOOL_OPTIONS"] = "-Dfile.encoding=UTF-8"
+    env["JAVA_TOOL_OPTIONS"] = "-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8"
 
     tmp_dir = tempfile.mkdtemp(prefix="expresso-check-")
     try:
