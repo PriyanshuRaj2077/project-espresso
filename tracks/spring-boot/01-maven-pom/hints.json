@@ -1,0 +1,32 @@
+{
+  "task-1": {
+    "1": "Look at the top-level <groupId>, <artifactId>, and <version> tags right below <modelVersion>.",
+    "2": "Replace the placeholder org.example / old-app / 1.0.0 values with Tapri Cloud's coordinates.",
+    "3": "Structure: set project-level groupId to com.tapri, artifactId to tapri-cloud, and version to 0.0.1-SNAPSHOT."
+  },
+  "task-2": {
+    "1": "A Spring Boot build inherits dependency versions and plugin defaults from a <parent> POM.",
+    "2": "Make sure you include an empty <relativePath/> inside <parent> so Maven does not look in ../pom.xml.",
+    "3": "Structure: add a <parent> block with groupId org.springframework.boot, artifactId spring-boot-starter-parent, version 4.1.3, and <relativePath/>."
+  },
+  "task-3": {
+    "1": "Check the <properties> section of pom.xml for the compiler target version.",
+    "2": "Starter currently sets java.version to 17; Spring Boot 4 here requires Java 25 LTS.",
+    "3": "Structure: update the <java.version> property value inside <properties> to 25."
+  },
+  "task-4": {
+    "1": "Spring Boot 4 replaced the old monolithic web starter with modular webmvc starters, and the parent BOM supplies versions.",
+    "2": "Check both pom.xml (no <version> tag, not spring-boot-starter-web) and answer.txt (who picks versions + upgrade effect).",
+    "3": "Structure: add <dependency> for org.springframework.boot:spring-boot-starter-webmvc without <version>, and explain in answer.txt how parent dependencyManagement/BOM picks versions and keeps them aligned on parent upgrades."
+  },
+  "task-5": {
+    "1": "Testing dependencies should not be bundled into the runtime application JAR.",
+    "2": "Use the modular test starter matching spring-boot-starter-webmvc, omitting <version> and restricting its scope.",
+    "3": "Structure: add a <dependency> for org.springframework.boot:spring-boot-starter-webmvc-test with <scope>test</scope> and no <version>."
+  },
+  "task-6": {
+    "1": "Maven profiles live inside a top-level <profiles> block and can define profile-scoped <properties>.",
+    "2": "Check both the profile <id> and the exact property name spring-boot.run.profiles inside that profile's <properties>.",
+    "3": "Structure: add <profiles><profile> with <id>prod</id> and <properties><spring-boot.run.profiles>prod</spring-boot.run.profiles></properties>."
+  }
+}
