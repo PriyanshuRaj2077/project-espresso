@@ -22,6 +22,10 @@ Active **ONLY** when the user's message explicitly starts with `[BUILDER MODE]`.
   2. **GREEN:** Temporary reference solution passes 100% of hidden checks offline.
   3. **CLEAN RESET:** Reference solution is archived in `.reference-solutions/`, and workspace is reset to starter via `.\cli\lab.cmd reset <track>/<chapter> --force`.
   4. **STATE CLEAN:** Run `.\cli\lab.cmd state-clear <track>/<chapter>` so the learner starts at `0/N` with zero fake streaks or completions.
+- **MANDATORY OFFICIAL DOCS FETCH (BEFORE WRITING ANY CHAPTER FILES):**
+  - Use web search / URL fetch to read the official documentation for the chapter's topic from `https://docs.spring.io/spring-boot/` (version `4.1`) and/or `https://docs.oracle.com/en/java/javase/25/docs/api/`.
+  - Do NOT rely on memory alone for annotations, properties, or behavior. If a doc page cannot be fetched, stop and report before generating the chapter.
+  - Add an `## Official References` section at the bottom of `lesson.md` listing the exact official URLs fetched and verified.
 
 ### b) LEARNER MODE
 Default mode **whenever `[BUILDER MODE]` is NOT in the prompt**.

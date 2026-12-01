@@ -70,3 +70,10 @@ Add a `<profiles>` section containing a `<profile>` with:
 2. In `workspace/answer.txt`, explain:
    - **Who** selects the exact version for `spring-boot-starter-webmvc` when `<version>` is omitted (mention the parent POM / BOM / `<dependencyManagement>`).
    - **What happens** to your managed dependencies when you upgrade the Spring Boot `<parent>` version in the future.
+
+---
+
+## Official References
+- Build Systems & Modular Starters (`spring-boot-starter-webmvc` — Spring Boot 4.1): https://docs.spring.io/spring-boot/4.1/reference/using/build-systems.html
+- Using the Spring Boot Maven Plugin (`spring-boot-starter-parent`, `spring-boot-maven-plugin` — Spring Boot 4.1): https://docs.spring.io/spring-boot/4.1/maven-plugin/using.html
+- Running Your Application with Maven (`spring-boot:run`, `spring-boot.run.profiles` — Spring Boot 4.1): https://docs.spring.io/spring-boot/4.1/maven-plugin/run.html

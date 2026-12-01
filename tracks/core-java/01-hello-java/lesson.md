@@ -111,3 +111,10 @@ System.out.print("Done");
 
 1. In `Counter.java`, implement `public static String[] predictPrintOutput()` returning a `String[]` containing the exact console lines produced by that snippet (without trailing `\n` characters inside each array element).
 2. In `workspace/answer.txt`, explain **why** those lines appear that way — clearly describing how `System.out.print` differs from `System.out.println` in terms of cursor movement and newlines.
+
+---
+
+## Official References
+- `java.io.PrintStream` (`print`, `println`, `printf` — Java SE 25 & JDK 25): https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html
+- `java.lang.System` (`System.out` — Java SE 25 & JDK 25): https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/System.html
+- `java.lang.String` (`String.format` — Java SE 25 & JDK 25): https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html

@@ -64,3 +64,12 @@ Map `menuUnderPrice(...)` to `GET /menu/under` using `@RequestParam` for `price`
    - `@SpringBootConfiguration`
    - `@EnableAutoConfiguration`
    - `@ComponentScan`
+
+---
+
+## Official References
+- Developing Your First Spring Boot Application (Spring Boot 4.1): https://docs.spring.io/spring-boot/4.1/tutorial/first-application/index.html
+- Servlet Web Applications & Spring MVC (Spring Boot 4.1): https://docs.spring.io/spring-boot/4.1/reference/web/servlet.html
+- Using the `@SpringBootApplication` Annotation (Spring Boot 4.1): https://docs.spring.io/spring-boot/4.1/reference/using/using-the-springbootapplication-annotation.html
+- `@SpringBootApplication` Javadoc (Spring Boot 4.1.3 API): https://docs.spring.io/spring-boot/4.1/api/java/org/springframework/boot/autoconfigure/SpringBootApplication.html
+- Embedded Web Servers (`server.port` — Spring Boot 4.1): https://docs.spring.io/spring-boot/4.1/how-to/webserver.html
