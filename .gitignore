@@ -1,0 +1,17 @@
+# Archived reference solutions
+.reference-solutions/
+
+# Local lab progress and stats (holds local progress/stats)
+.lab-state/
+
+# Maven & Java build artifacts
+target/
+*.class
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
