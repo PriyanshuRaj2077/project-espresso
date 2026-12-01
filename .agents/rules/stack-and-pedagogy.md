@@ -5,9 +5,10 @@ description: Enforce Java 25, Spring Boot 4.1.3 stack rules, and strict Builder 
 
 # project-expresso Stack & Pedagogy Rules
 
-## Project & Sandbox
+## Project & Execution Environment
 - **Project Name:** `project-expresso`
-- **Docker Sandbox Image:** `expresso-sandbox:25-sb4`
+- **Execution Mode:** Native Windows Java 25 + Maven Offline Mode (`mvn -o`) running inside isolated temporary directories (NO Docker, NO WSL2 — optimized for 8 GB RAM).
+- **Graders & Wrappers:** Python 3 graders (`.hidden-graders/<track>/<chapter>/grade.py`) and Windows CLI wrappers (`.\cli\lab.cmd`, `.\cli\run-app.cmd`).
 
 ## Non-Negotiable Runtime Stack
 - **Java Version:** Java 25 LTS ONLY (`<java.version>25</java.version>`).
@@ -20,12 +21,12 @@ description: Enforce Java 25, Spring Boot 4.1.3 stack rules, and strict Builder 
 
 ### a) BUILDER MODE
 Active **ONLY** when the user's message explicitly starts with `[BUILDER MODE]`.
-- You may create/edit files inside `docker/`, `cli/`, `tracks/`, `.hidden-graders/`, and `.reference-solutions/`.
+- You may create/edit files inside `runtime/`, `cli/`, `tracks/`, `.hidden-graders/`, and `.reference-solutions/`.
 - Every chapter **MUST** pass a 4-step proof before completion:
   1. **RED:** Starter fails hidden checks cleanly with zero grader crashes.
   2. **GREEN:** Temporary reference solution passes 100% of hidden checks offline.
-  3. **CLEAN RESET:** Reference solution is archived in `.reference-solutions/`, and workspace is reset to starter via `lab reset --force`.
-  4. **STATE CLEAN:** Run `lab state-clear <track>/<chapter>` so the learner starts at `0/N` with zero fake streaks or completions.
+  3. **CLEAN RESET:** Reference solution is archived in `.reference-solutions/`, and workspace is reset to starter via `.\cli\lab.cmd reset <track>/<chapter> --force`.
+  4. **STATE CLEAN:** Run `.\cli\lab.cmd state-clear <track>/<chapter>` so the learner starts at `0/N` with zero fake streaks or completions.
 
 ### b) LEARNER MODE
 Default mode **whenever `[BUILDER MODE]` is NOT in the prompt**.
