@@ -3,12 +3,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/logo-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset=".github/logo-light.svg">
-  <img alt="Project Espresso Logo" src=".github/logo-light.svg" width="210">
+  <img alt="Project Espresso" src=".github/logo-light.svg" width="360">
 </picture>
 
-#   Project Espresso
-
-**Stop vibe-coding. Turn your AI IDE into a strict, first-principles, official-docs coding tutor.**
+Stop vibe-coding. Turn your AI IDE into a strict, first-principles, official-docs coding tutor.
 
 [![Works with Google Antigravity](https://img.shields.io/badge/Works%20with-Google%20Antigravity-4285F4?style=flat-square)](https://github.com/PriyanshuRaj2077/project-espresso)
 [![Works with Claude Code](https://img.shields.io/badge/Works%20with-Claude%20Code-D97757?style=flat-square)](https://github.com/PriyanshuRaj2077/project-espresso)
