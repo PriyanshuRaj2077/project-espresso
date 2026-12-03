@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/logo-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset=".github/logo-light.svg">
-  <img alt="Project Espresso" src=".github/logo-light.svg" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/espresso-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".github/espresso-header-light.svg">
+  <img alt="Project Espresso" src=".github/espresso-header-light.svg" width="360">
 </picture>
 
 Stop vibe-coding. Turn your AI IDE into a strict, first-principles, official-docs coding tutor.
