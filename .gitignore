@@ -1,17 +1,29 @@
-# Archived reference solutions
-.reference-solutions/
-
-# Local lab progress and stats (holds local progress/stats)
-.lab-state/
-
-# Maven & Java build artifacts
-target/
+# Java / JVM
 *.class
+target/
+build/
+out/
+.gradle/
 
-# Python cache
+# JS / TS / React
+node_modules/
+dist/
+.next/
+.vite/
+
+# Python
 __pycache__/
 *.pyc
+.venv/
+venv/
 
-# OS files
+# C / C++ / Rust / Go
+*.exe
+*.o
+*.out
+
+# OS / IDE
 .DS_Store
 Thumbs.db
+.idea/
+*.iml

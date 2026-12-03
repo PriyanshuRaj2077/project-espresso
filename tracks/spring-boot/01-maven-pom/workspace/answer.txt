@@ -1,3 +1,0 @@
-# Interview Defense (Task 4)
-# 1. Who chooses the exact version of spring-boot-starter-webmvc when <version> is omitted?
-# 2. What happens to your dependency versions when you upgrade the Spring Boot parent version?

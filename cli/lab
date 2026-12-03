@@ -1,4 +1,0 @@
-#!/usr/bin/env sh
-PY=python3
-command -v python3 >/dev/null 2>&1 || PY=python
-PYTHONUTF8=1 PYTHONIOENCODING=utf-8 exec "$PY" "$(dirname "$0")/lab.py" "$@"
