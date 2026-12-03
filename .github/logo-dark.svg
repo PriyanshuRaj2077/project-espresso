@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Project Espresso Logo (Dark Mode)">
+  <defs>
+    <linearGradient id="sunDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F05444" />
+      <stop offset="55%" stop-color="#C82D24" />
+      <stop offset="100%" stop-color="#5C100C" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="ringDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E84A3C" />
+      <stop offset="50%" stop-color="#9E2019" />
+      <stop offset="100%" stop-color="#E84A3C" />
+    </linearGradient>
+    <linearGradient id="cupDark" x1="0%" y1="20%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#FAF0E6" />
+      <stop offset="28%" stop-color="#A8826C" />
+      <stop offset="58%" stop-color="#2D1813" />
+      <stop offset="100%" stop-color="#1A0E0B" />
+    </linearGradient>
+    <linearGradient id="steamDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7EE" />
+      <stop offset="100%" stop-color="#E5CEBA" />
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle dark medallion tint for depth without hard box -->
+  <circle cx="200" cy="200" r="184" fill="#120908" fill-opacity="0.35" />
+
+  <!-- Outer crimson ring -->
+  <circle cx="200" cy="200" r="182" fill="none" stroke="url(#ringDark)" stroke-width="5" />
+  <circle cx="200" cy="200" r="175" fill="none" stroke="#E84A3C" stroke-width="1.2" stroke-opacity="0.35" />
+
+  <!-- Crimson rising sun disc -->
+  <circle cx="200" cy="140" r="88" fill="url(#sunDark)" />
+
+  <!-- Steam wisps -->
+  <path d="M196 146 C178 124, 212 104, 198 70 C216 94, 218 118, 196 146 Z" fill="url(#steamDark)" />
+  <path d="M212 146 C204 128, 224 114, 218 92 C230 108, 228 128, 212 146 Z" fill="url(#steamDark)" opacity="0.92" />
+
+  <!-- Cup handle -->
+  <path d="M242 168 C272 166, 274 206, 236 208" fill="none" stroke="#FAF0E6" stroke-width="8" stroke-linecap="round" />
+
+  <!-- Cup body -->
+  <path d="M146 160 L246 160 C244 198, 228 222, 196 222 C164 222, 148 198, 146 160 Z" fill="url(#cupDark)" stroke="#FAF0E6" stroke-width="2.5" stroke-linejoin="round" />
+
+  <!-- Cup rim -->
+  <ellipse cx="196" cy="160" rx="50" ry="6.5" fill="#2A1713" stroke="#FAF0E6" stroke-width="2.5" />
+
+  <!-- Code brackets inside cup -->
+  <g fill="none" stroke="#FFF8F0" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="180,183 169,192 180,201" />
+    <line x1="201" y1="180" x2="191" y2="204" />
+    <polyline points="212,183 223,192 212,201" />
+  </g>
+
+  <!-- Saucer -->
+  <ellipse cx="196" cy="229" rx="68" ry="8" fill="#FAF0E6" />
+  <ellipse cx="196" cy="227.5" rx="52" ry="4.5" fill="#3B211B" />
+
+  <!-- Wordmark -->
+  <text x="200" y="274" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="33" font-weight="500" letter-spacing="1.5" fill="#FAF2E8">Project</text>
+  <text x="200" y="321" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="800" font-style="italic" letter-spacing="-0.5" fill="#FFF8F0">Espresso</text>
+
+  <!-- Crimson swoosh underline -->
+  <path d="M108 344 Q202 329 294 338 Q202 337 108 344 Z" fill="#E84A3C" />
+</svg>
