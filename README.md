@@ -6,7 +6,7 @@
   <img alt="Project Espresso Logo" src=".github/logo-light.svg" width="210">
 </picture>
 
-# ☕ Project Espresso
+#   Project Espresso
 
 **Stop vibe-coding. Turn your AI IDE into a strict, first-principles, official-docs coding tutor.**
 
